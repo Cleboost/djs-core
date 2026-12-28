@@ -10,19 +10,19 @@
 		"prepack": "bun run build && bun run types"
 	},
 	"dependencies": {
-		"drizzle-orm": "0.45.2"
+		"drizzle-orm": "0.45.4"
 	},
 	"peerDependencies": {
 		"@djs-core/runtime": ">=1.13.1",
 		"discord.js": "catalog:",
-		"drizzle-orm": "0.45.2"
+		"drizzle-orm": "0.45.4"
 	},
 	"devDependencies": {
 		"@djs-core/runtime": "workspace:*",
 		"@libsql/client": "0.17.4",
 		"@types/bun": "1.3.14",
 		"drizzle-kit": "0.31.10",
-		"mysql2": "3.24.2",
+		"mysql2": "3.25.0",
 		"postgres": "3.4.9"
 	},
 	"peerDependenciesMeta": {
